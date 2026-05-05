@@ -1,0 +1,9 @@
+### Criar Transação
+POST http://localhost:3333/transactions
+Content-Type: application/json
+
+{
+    "title": "Salário",
+    "amount": 5000,
+    "type": "credit"
+}
